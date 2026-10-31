@@ -1,5 +1,5 @@
 ---
-title: "Lanza 的口袋心脏病"
+title: "[游戏 · 旧作]Lanza 的口袋心脏病"
 cover:
     image: "imgs/icons/poster-2020.jpg"
     relative: false

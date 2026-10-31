@@ -55,6 +55,12 @@ theme = "PaperMod"
 [markup.goldmark.renderer]
   unsafe = true
 
+[markup.goldmark.parser]
+wrapStandAloneImageWithinParagraph = false
+
+[markup.goldmark.parser.attribute]
+block = true
+
 [[menu.main]]
   identifier = "posts"
   name = "博文"

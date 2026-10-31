@@ -1,0 +1,15 @@
+img.pixel {
+    image-rendering: -moz-crisp-edges;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    image-rendering: pixelated;
+    -ms-interpolation-mode: nearest-neighbor;
+
+    height: auto;
+    max-width: 100%;
+}
+
+img.pixel[style*="--w"] {
+    max-width: none;
+    width: max(var(--w), round(down, 100%, var(--w)));
+}

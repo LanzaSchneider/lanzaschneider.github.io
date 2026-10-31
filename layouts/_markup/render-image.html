@@ -1,0 +1,18 @@
+{{- $u := .Destination -}}
+{{- $w := 0 -}}
+{{- $res := .Page.Resources.GetMatch $u -}}
+{{- if not $res -}}
+  {{- $res = resources.GetMatch $u -}}
+{{- end -}}
+{{- with $res -}}
+  {{- if reflect.IsImageResourceWithMeta . -}}
+    {{- $w = .Width -}}
+  {{- end -}}
+{{- end -}}
+
+<img src="{{ $u | safeURL }}"
+  {{- with .PlainText }} alt="{{ . }}"{{ end -}}
+  {{- with .Title }} title="{{ . }}"{{ end -}}
+  {{- with .Attributes.class }} class="{{ . }}"{{ end -}}
+  {{- if $w }} style="--w:{{ $w }}px"{{ end -}}
+>

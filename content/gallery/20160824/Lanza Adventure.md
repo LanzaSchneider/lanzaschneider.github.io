@@ -1,5 +1,5 @@
 ---
-title: "Lanza Adventure"
+title: "[游戏 · 旧作]Lanza Adventure"
 cover:
     image: "imgs/icons/icon-2016.png"
     relative: false
